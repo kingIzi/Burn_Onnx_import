@@ -1,0 +1,6 @@
+[env]
+LIBTORCH = "C:\\Users\\scott\\Documents\\c++\\tools\\libtorch-win-shared-with-deps-2.9.1+cu128\\libtorch"
+LIBTORCH_INCLUDE = "C:\\Users\\scott\\Documents\\c++\\tools\\libtorch-win-shared-with-deps-2.9.1+cu128\\libtorch"
+LIBTORCH_LIB = "C:\\Users\\scott\\Documents\\c++\\tools\\libtorch-win-shared-with-deps-2.9.1+cu128\\libtorch"
+LIBTORCH_BYPASS_VERSION_CHECK = "1"
+TORCH_CUDA_VERSION = "cu128"

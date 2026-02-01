@@ -1,0 +1,19 @@
+[package]
+name = "dont_do_this_burn"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = {path = "../crates/burn/crates/burn", features = ["tch"]}
+burn-store = {path = "../crates/burn/crates/burn-store", features = ["burnpack"]}
+tch = {path = "../crates/tch-rs"}
+imageproc = {path = "../crates/imageproc"}
+ab_glyph = {path = "../crates/ab-glyph/glyph"}
+
+[build-dependencies]
+burn-onnx = {path = "../crates/burn-onnx/crates/burn-onnx"}
+
+[patch.crates-io]
+tch = { path = "../crates/tch-rs" }
+torch-sys = { path = "../crates/tch-rs/torch-sys" }
+ab_glyph = {path = "../crates/ab-glyph/glyph"}
